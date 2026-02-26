@@ -1,0 +1,7 @@
+{
+  "name": "LumiStyle Virtual Closet",
+  "description": "A smart AI-powered fashion assistant that catalogs your wardrobe via camera and generates personalized daily outfits using Gemini's advanced styling logic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
